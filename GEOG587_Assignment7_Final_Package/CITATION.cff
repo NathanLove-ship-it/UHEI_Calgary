@@ -1,0 +1,8 @@
+Title: Urban Heat Inequality Index (UHEI) – Calgary Data Package
+authors:
+  - family-names: Love
+    given-names: Nathan
+version: 1.0.0
+date-released: 2025-10-31
+license: CC-BY-4.0
+repository-code: https://github.com/nathanlove/UHEI_Calgary
